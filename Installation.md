@@ -18,6 +18,6 @@ As usual:
     $ make
     $ sudo make install
 
-You will also need to install "lebiniou-data".
+You will also need to install "[lebiniou-data](http://dl.biniou.net/biniou/tar/)".
 
 Resolve any dependency problem you may have, compile, install, optionally pray, launch.
