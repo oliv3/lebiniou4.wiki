@@ -6,7 +6,7 @@ The aim of this software is to allow *YOU* to easily create video animations rea
 
 Mix inputs as [LeBiniou 3](http://biniou.net) and your favorite videos to achieve hypnotizing results
 
-See it in action ! [DJ MK](https://www.youtube.com/channel/UCXbTs41ghfuy_dZpU81GgvQ) has some nice videos running LeBiniou4 for live recordings
+See it in action ! [DJ MK](https://www.youtube.com/channel/UCXbTs41ghfuy_dZpU81GgvQ) has some nice videos running LeBiniou 4 for live recordings
 
 * [[Installation]]
 * [[Usage]]
