@@ -2,7 +2,7 @@
 
 ## Debian packages
 
-This is by far the easiest way to install
+This is by far the easiest way to install.
 
 A Debian/unstable package for amd64 is available [here](http://dl.biniou.net/biniou4/lebiniou4-data_4.0-1_all.deb).
 You'll need the "lebiniou-data" package, which is available from official Debian repositories.
@@ -18,6 +18,6 @@ As usual:
     $ make
     $ sudo make install
 
-You will also need to install "lebiniou-data"
+You will also need to install "lebiniou-data".
 
-Resolve any dependency problem you may have, pray, start
+Resolve any dependency problem you may have, pray, launch.
