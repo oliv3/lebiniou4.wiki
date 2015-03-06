@@ -20,4 +20,4 @@ As usual:
 
 You will also need to install "lebiniou-data".
 
-Resolve any dependency problem you may have, pray, launch.
+Resolve any dependency problem you may have, compile, install, optionally pray, launch.
