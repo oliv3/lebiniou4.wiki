@@ -1,7 +1,18 @@
-# LeBiniou4 - Temporary title
+# LeBiniou 4 - Temporary title
 
 ## Installation
 
-### Debian-based packages
+### Debian packages
+
+A Debian/unstable package is available [here](http://dl.biniou.net/biniou4/lebiniou4-data_4.0-1_all.deb).
+
+You'll also need the "lebiniou-data" package, which is in official Debian repositories.
 
 ### From sources
+
+A tarball is available [here](http://dl.biniou.net/biniou4/lebiniou4-4.0.tar.gz).
+As usual:
+
+    $ ./configure
+    $ make
+    $ sudo make install
