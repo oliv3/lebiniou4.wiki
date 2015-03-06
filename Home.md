@@ -1,3 +1,3 @@
 # LeBiniou 4 - Temporary title
 
-Installation
+[[Installation]]
