@@ -1,4 +1,4 @@
-# Running Le Biniou
+# Running LeBiniou
 
 From the shell:
 
