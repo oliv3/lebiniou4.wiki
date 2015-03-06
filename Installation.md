@@ -17,3 +17,5 @@ As usual:
     $ ./configure
     $ make
     $ sudo make install
+
+Resolve any dependency problem you may have, pray, start
