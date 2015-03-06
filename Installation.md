@@ -7,7 +7,7 @@ This is by far the easiest way to install.
 A Debian/unstable package for amd64 is available [here](http://dl.biniou.net/biniou4/lebiniou4-data_4.0-1_all.deb).
 You'll need the "lebiniou-data" package, which is available from official Debian repositories.
 
-## Use the sources, Luke
+## Use the source, Luke
 
 For the braveheart, grab the sources. YMMV :)
 
