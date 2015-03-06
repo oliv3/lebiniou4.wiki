@@ -5,8 +5,7 @@
 ### Debian packages
 
 A Debian/unstable package for amd64 is available [here](http://dl.biniou.net/biniou4/lebiniou4-data_4.0-1_all.deb).
-
-You'll also need the "lebiniou-data" package, which is in official Debian repositories.
+You'll need the "lebiniou-data" package, which is available in official Debian repositories.
 
 ### From sources
 
