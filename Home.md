@@ -1,4 +1,4 @@
-# LeBiniou4 - Enhance your music
+# LeBiniou4 - Temporary title
 
 ## Installation
 
