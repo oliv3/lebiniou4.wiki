@@ -1,6 +1,6 @@
 # LeBiniou 4 - Alpha release
 
-Welcome to LeBiniou 4 project's Wiki ! Please note that this software is still in Alpha stage, we are actively working and documentation, any help is welcome.
+Welcome to LeBiniou 4 project's Wiki ! Please note that this software is still in Alpha stage, we are actively working on documentation, any help is welcome.
 
 The aim of this software is to allow *YOU* to easily create video animations reacting to your audio session.
 
