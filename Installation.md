@@ -18,4 +18,6 @@ As usual:
     $ make
     $ sudo make install
 
+You will also need to install "lebiniou-data"
+
 Resolve any dependency problem you may have, pray, start
