@@ -1,6 +1,10 @@
-# Launching Le Biniou
+# Running Le Biniou
+
+From the shell:
 
     $ lebiniou4
+
+Depending on your window manager, you may run it from Applications>Multimedia>LeBiniou4
 
 Two command-line options:
 
