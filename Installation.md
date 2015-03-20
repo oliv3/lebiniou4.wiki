@@ -1,5 +1,7 @@
 # Installation
 
+This software is still in alpha-stage, now "alpha8".
+
 ## Debian packages
 
 This is by far the easiest way to install.
