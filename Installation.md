@@ -1,6 +1,6 @@
 # Installation
 
-This software is still in alpha-stage, now "alpha8". Features can be added or removed anytime. When everyone agrees of the functionalities we'll switch to beta-stage. In the meantime you can contact us via XMPP, &lt;oliv3@biniou.net>, &lt;mrkebab@biniou.net>
+This software is still in alpha-stage, now "alpha8". Features can be added or removed anytime. When everyone agrees of the functionalities we'll switch to beta-stage. In the meantime you can contact us via XMPP: &lt;oliv3@biniou.net>, &lt;mrkebab@biniou.net>
 
 ## Debian packages
 
