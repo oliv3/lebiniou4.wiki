@@ -2,7 +2,7 @@
 
 We recommend you to download some configuration and data files, so you can have some material / demos to start with LeBiniou4.
 
-Simply clone [the samples directory](https://github.com/oliv3/LeBiniou4-samples) and you're ready to go !
+Simply clone the [samples directory](https://github.com/oliv3/LeBiniou4-samples) and you're ready to go !
 
 # Running LeBiniou
 
