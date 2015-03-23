@@ -11,7 +11,7 @@ You'll need the "lebiniou-data" package, which is available from official Debian
 
 ## Use the source, Luke
 
-For the braveheart, grab the sources. YMMV :)
+For the braveheart, grab the sources :)
 
 A tarball is available [here](http://dl.biniou.net/biniou4/lebiniou4-4.0~alpha8.tar.gz).
 As usual:
