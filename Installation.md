@@ -10,7 +10,7 @@ A Debian/unstable package for amd64 is available [here](http://dl.biniou.net/bin
 
 ## Use the source, Luke
 
-For the braveheart, grab the sources :)
+For the braveheart :)
 
 A tarball is available [here](http://dl.biniou.net/biniou4/lebiniou4-4.0~alpha8.tar.gz).
 As usual:
