@@ -16,7 +16,7 @@ Command-line options:
 
 * --size &lt;size> eg: --size 1024x768
 * --config &lt;file> eg: --config ~/lebiniou4/myconfig.conf
-* --check-config &lt;file> check if your configuration file is OK
+* --check-config &lt;file> : check if your configuration file is OK
 
 When you have downloaded the samples, start it like this:
 
