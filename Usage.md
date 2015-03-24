@@ -12,18 +12,15 @@ From the shell:
 
 Depending on your window manager, you may run it from Applications>Multimedia>LeBiniou4
 
+If no options are given, a pop-up dialog will ask you to set a screen size and choose a configuration file. These settings will be saved for later runs.
+
 Command-line options:
 
 * --size &lt;size> eg: --size 1024x768
 * --config &lt;file> eg: --config ~/lebiniou4/myconfig.conf
+* --check-config &lt;file> check if your configuration file is OK
 
-If no options are given, a pop-up dialog will ask you to set a screen size and choose a configuration file. These settings will be saved for later runs.
-
-* --check-config &lt;file>
-
-Use this to check if your configuration file is OK
-
-If you have the samples handy, run it like:
+When you have downloaded the samples, start it like this:
 
     $ lebiniou4 --size 640x480 --config ~/LeBiniou4-samples/mixer-1_track.conf
     $ lebiniou4 --size 640x480 --config ~/LeBiniou4-samples/mixer-2_tracks.conf
